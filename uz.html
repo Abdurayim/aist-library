@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AIST kutubxonasi — Toshkentdagi Ahmad xalqaro maktabining raqamli kutubxonasi. Bepul elektron kitoblar, audiokitoblar va o‘quv manbalarini toping.">
+  <title>AIST kutubxonasi | Toshkentdagi Ahmad xalqaro maktabi</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg">
+  <link rel="canonical" href="https://aistlibrary.uz/uz.html">
+  <link rel="alternate" hreflang="en" href="https://aistlibrary.uz/">
+  <link rel="alternate" hreflang="uz" href="https://aistlibrary.uz/uz.html">
+  <link rel="alternate" hreflang="ru" href="https://aistlibrary.uz/ru.html">
+  <link rel="alternate" hreflang="x-default" href="https://aistlibrary.uz/">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "AIST Library",
+      "alternateName": ["AIST kutubxonasi", "Библиотека AIST"],
+      "url": "https://aistlibrary.uz/",
+      "inLanguage": ["en", "uz", "ru"]
+    }
+  </script>
+  <script>
+    try {
+      const savedTheme = localStorage.getItem("aist-library-theme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        document.documentElement.dataset.theme = savedTheme;
+      }
+    } catch {
+      // The page can still use the device's color scheme.
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="translations.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#catalog" data-copy="skip">Kutubxonalarga o‘tish</a>
+  <header class="site-header" id="top">
+    <div class="shell header-content">
+      <a class="brand" href="#top">
+        <span class="school-mark" aria-hidden="true"></span>
+        <span><strong>AIST Library</strong><small data-copy="school">Toshkentdagi Ahmad xalqaro maktabi</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Kutubxonalar va maktab xizmatlari" data-label="navigation">
+        <a href="#uzbek" data-copy="uzbek">O‘zbekiston kutubxonalari</a>
+        <a href="#foreign" data-copy="foreign">Xorijiy kutubxonalar</a>
+        <a class="mail" href="https://mail.ahmadai.uz/" target="_blank" rel="noopener noreferrer">AIST Mail</a>
+        <a class="projects" href="https://t.me/aistprojectbot" target="_blank" rel="noopener noreferrer">AIST Projects</a>
+      </nav>
+      <div class="header-controls">
+        <div class="language-control">
+          <span class="icon" data-icon="globe" aria-hidden="true"></span>
+          <select id="language" aria-label="Sayt tili">
+            <option value="en" lang="en">English</option>
+            <option value="uz" selected lang="uz">O‘zbekcha</option>
+            <option value="ru" lang="ru">Русский</option>
+          </select>
+          <span class="icon language-chevron" data-icon="chevron" aria-hidden="true"></span>
+        </div>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Qorong‘i rejimga o‘tish" hidden>
+          <span class="icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="shell">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-photos" aria-hidden="true">
+          <div class="hero-slide is-current" data-photo="reception"></div>
+          <div class="hero-slide" data-photo="shelves"></div>
+          <div class="hero-slide" data-photo="lounge"></div>
+          <div class="hero-slide" data-photo="reading-table"></div>
+          <div class="hero-slide" data-photo="study-table"></div>
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow"><span class="icon" data-icon="book" aria-hidden="true"></span><span data-copy="readingRoom">Raqamli o‘quv zali</span></p>
+          <h1 id="hero-title"><span data-copy="headline">AIST kutubxonasi</span> <em data-copy="headlineAccent">Kitoblar bir qadam narida.</em></h1>
+          <p class="hero-description" data-copy="intro">Toshkentdagi Ahmad xalqaro maktabining raqamli kutubxonasi. O‘zbekiston va jahon kutubxonalaridan bepul elektron kitoblar, audiokitoblar va o‘quv manbalarini toping.</p>
+          <a class="hero-button" href="#catalog"><span data-copy="browse">Kutubxonalarni ko‘rish</span><span class="icon" data-icon="down" aria-hidden="true"></span></a>
+        </div>
+        <div class="hero-controls" role="group" aria-label="Kutubxona suratlari" data-label="heroPhotos" hidden>
+          <button type="button" class="hero-control" data-slide-step="-1" data-label="previousPhoto" aria-label="Oldingi surat">
+            <span class="icon" data-icon="left" aria-hidden="true"></span>
+          </button>
+          <span class="hero-count" aria-hidden="true"></span>
+          <button type="button" class="hero-control" data-slide-step="1" data-label="nextPhoto" aria-label="Keyingi surat">
+            <span class="icon" data-icon="right" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="hero-control hero-playback" aria-label="Pause slideshow">
+            <span class="icon" aria-hidden="true"></span>
+          </button>
+          <span class="hero-status visually-hidden" role="status"></span>
+        </div>
+      </section>
+
+      <div class="catalog" id="catalog" tabindex="-1">
+        <div class="catalog-toolbar">
+          <h2 data-copy="catalog">Kutubxonalar katalogi</h2>
+          <div class="search-box" role="search">
+            <span class="icon" data-icon="search" aria-hidden="true"></span>
+            <input id="library-search" type="search" aria-label="Kutubxonalarni qidirish" placeholder="Kutubxonalarni qidirish…" autocomplete="off">
+          </div>
+        </div>
+        <p id="search-status" class="visually-hidden" role="status"></p>
+        <p id="empty-state" class="empty-state" data-copy="empty" hidden>No libraries match your search.</p>
+        <section id="uzbek" class="collection" aria-labelledby="uzbek-title">
+          <div class="collection-heading">
+            <span class="collection-icon icon" data-icon="landmark" aria-hidden="true"></span>
+            <div>
+              <h3 id="uzbek-title" data-copy="uzbek">O‘zbekiston kutubxonalari</h3>
+              <p data-copy="uzbekDescription">O‘zbekistondagi adabiyot, audiokitoblar va o‘quv manbalari.</p>
+            </div>
+          </div>
+          <div class="card-grid" id="uzbek-cards"></div>
+        </section>
+        <section id="foreign" class="collection" aria-labelledby="foreign-title">
+          <div class="collection-heading">
+            <span class="collection-icon icon" data-icon="globe" aria-hidden="true"></span>
+            <div>
+              <h3 id="foreign-title" data-copy="foreign">Xorijiy kutubxonalar</h3>
+              <p data-copy="foreignDescription">Jahon kutubxonalarining ochiq kitob va audiokitob to‘plamlari.</p>
+            </div>
+          </div>
+          <div class="card-grid" id="foreign-cards"></div>
+        </section>
+        <noscript><p class="empty-state">Kutubxonalar ro‘yxatini ko‘rish uchun JavaScript’ni yoqing.</p></noscript>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-content">
+      <a class="brand" href="#top">
+        <span class="school-mark" aria-hidden="true"></span>
+        <span><strong>AIST Library</strong><small data-copy="school">Toshkentdagi Ahmad xalqaro maktabi</small></span>
+      </a>
+      <a class="back-to-top" href="#top"><span data-copy="top">Yuqoriga</span><span class="icon" data-icon="up" aria-hidden="true"></span></a>
+    </div>
+  </footer>
+
+  <template id="library-card">
+    <article class="library-card">
+      <div class="card-photo">
+        <span class="format-badge"><span class="icon"></span><span class="format-label"></span></span>
+      </div>
+      <div class="card-body">
+        <h4></h4>
+        <p class="card-description"></p>
+        <p class="access"><span class="icon"></span><span class="access-label"></span></p>
+        <a class="visit-link" target="_blank" rel="noopener noreferrer"><span class="visit-label"></span><span class="icon" data-icon="external" aria-hidden="true"></span></a>
+      </div>
+    </article>
+  </template>
+</body>
+</html>
