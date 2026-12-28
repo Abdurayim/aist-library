@@ -35,6 +35,8 @@ const translations = {
     newTab: "opens in a new tab",
     empty: "No libraries match your search.",
     results: (count) => count === 1 ? "1 library found." : count + " libraries found.",
+    creatorCredit: "Website creator & maintainer",
+    profession: "Software Engineer",
     top: "Back to top"
   },
   uz: {
@@ -73,6 +75,8 @@ const translations = {
     newTab: "yangi varaqda ochiladi",
     empty: "Qidiruvga mos kutubxona topilmadi.",
     results: (count) => count + " ta kutubxona topildi.",
+    creatorCredit: "Sayt yaratuvchisi va texnik mas’uli",
+    profession: "Dasturiy ta’minot muhandisi",
     top: "Yuqoriga"
   },
   ru: {
@@ -111,6 +115,8 @@ const translations = {
     newTab: "откроется в новой вкладке",
     empty: "По вашему запросу ничего не найдено.",
     results: (count) => "Найдено библиотек: " + count + ".",
+    creatorCredit: "Создание и поддержка сайта",
+    profession: "Инженер-программист",
     top: "Наверх"
   }
 };

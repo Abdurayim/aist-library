@@ -182,6 +182,13 @@ button, input, select { font: inherit; }
 .empty-state { padding: 25px 0; color: var(--muted); }
 
 .site-footer { padding-block: 27px; border-top: 1px solid var(--line); background: var(--surface); }
+.footer-content { display: grid; grid-template-columns: 1fr auto 1fr; }
+.footer-content .brand { justify-self: start; }
+.footer-content .back-to-top { justify-self: end; }
+.creator { display: flex; align-items: center; gap: 16px; font-size: .9rem; color: var(--muted); line-height: 1.4; }
+.creator img { flex: none; object-fit: cover; object-position: center top; border-radius: 50%; box-shadow: 0 0 0 3px var(--accent-soft), 0 0 0 4px var(--accent-line); }
+.creator-credit { display: block; font-size: .72rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+.creator strong { display: block; margin-block: 3px; font-size: 1.2rem; letter-spacing: -.03em; color: var(--ink); }
 .footer-content .brand strong { font-size: 1rem; }
 .footer-content .school-mark { width: 29px; height: 33px; }
 .back-to-top { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; padding: 6px 11px; color: var(--accent); font-size: .8rem; font-weight: 600; white-space: nowrap; }
@@ -209,6 +216,8 @@ button, input, select { font: inherit; }
   .hero { min-height: 445px; }
 }
 @media (max-width: 960px) {
+  .footer-content { grid-template-columns: 1fr auto; }
+  .creator { grid-column: 1 / -1; grid-row: 2; justify-content: center; border-top: 1px solid var(--line); padding-top: 24px; }
   .card-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   #uzbek .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .header-content { gap: 14px; min-height: 72px; }
@@ -242,7 +251,8 @@ button, input, select { font: inherit; }
 @media (max-width: 465px) {
   .shell { width: calc(100% - 28px); }
   .header-content .brand small { max-width: 145px; }
-  .footer-content { gap: 10px; }
+  .footer-content { gap: 20px 10px; grid-template-columns: minmax(0, 1fr) auto; }
+  .creator { flex-direction: column; text-align: center; }
   .footer-content .brand { gap: 7px; padding-inline: 5px; }
   .catalog-toolbar { align-items: stretch; flex-direction: column; gap: 13px; }
   .search-box { width: 100%; }
